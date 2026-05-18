@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.env
+jarvis_memory.db
+logs/
+*.pyc

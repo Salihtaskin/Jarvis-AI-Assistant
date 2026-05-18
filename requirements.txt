@@ -1,0 +1,9 @@
+customtkinter
+google-genai
+SpeechRecognition
+pyttsx3
+pyaudio
+psutil
+requests
+python-dotenv
+keyboard
